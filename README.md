@@ -58,7 +58,7 @@ a shared internal virtual network named 'dsnet'. It automatically handles mounti
 ----------------------------------------------------------------------
 How to Run it
 ----------------------------------------------------------------------
-1. Open a terminal and run " docker-compose up -d "
+1. Open a terminal on your Docker Desktop and run " docker-compose up -d "
 2. Open a new terminal, name it "Redpanda" and run " docker exec -it redpanda rpk topic create vehicle_positions "
 3. Open a new terminal, name it "Producer" and run " python run_uxsim.py "
 4. Open a new terminal, name it "Consumer" and run " docker exec -it redpanda rpk topic consume vehicle_positions "
